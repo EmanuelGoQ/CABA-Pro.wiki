@@ -4,6 +4,14 @@ The CABA Basketball Association currently faces manual, decentralized, and error
 
 ***
 
+### team members
+
+- Emanuel Gonzalez Quintero
+- Samuel Aristizabal
+- Daniel Zapata
+
+***
+
 # **Actors**
 **1. Administrator**
 
