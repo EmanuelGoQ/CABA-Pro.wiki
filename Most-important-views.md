@@ -1,4 +1,4 @@
-# 📊 Main system views
+# Main system views
 
 ## Admin dashboard
 ![Imagen de WhatsApp 2025-09-10 a las 00 57 33_e5e1814f](https://github.com/user-attachments/assets/2a8d54f1-3df7-4c9d-b293-8a8a7827a47b)
